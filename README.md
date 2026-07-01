@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Interviewer
 
 MERN stack + Groq AI technical interview simulator.
@@ -71,3 +72,6 @@ Quick summary:
 - **Backend:** Render (`server/` root, `npm start`)
 - **Frontend:** Vercel (`client/` root, `VITE_API_URL` → Render API)
 - Set `CLIENT_URL` on Render to your Vercel URL for CORS
+=======
+# aiinterview
+>>>>>>> 5655a615ebc2ec8f8b4f94ff548f645dab760010
